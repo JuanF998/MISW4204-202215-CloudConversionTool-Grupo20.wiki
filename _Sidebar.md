@@ -4,4 +4,4 @@
 
 [Documentación API en Postman](https://documenter.getpostman.com/view/15051723/2s84LPvBgq)
 
-[Vídeo de sustentación]()
+[Vídeo de sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/j_tamayoo_uniandes_edu_co/ETP1JpdfycVNkloZvhKaDw0B85-QbkIAo6wbhxNX_CU-MQ?e=I3Gy7E)
