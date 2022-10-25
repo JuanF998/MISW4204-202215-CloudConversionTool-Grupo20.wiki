@@ -1,6 +1,6 @@
-[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/j_tamayoo_uniandes_edu_co/ET-pgSG5e6pLuklfavecFQsBuee3AnkSMdegatlBq0keDg?e=grjPTX)
+[Arquitectura, conclusiones y consideraciones](https://github.com/JuanF998/MISW4204-202215-CloudConversionTool-Grupo20/files/9857179/Proyecto.1.entrega.1.-.Arquitectura.conclusiones.y.consideraciones.pdf)
 
-[Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:b:/g/personal/j_tamayoo_uniandes_edu_co/EfsPh-JdZj9Hm4Yr7rNdTekB4y9NeD-6QZDkteVF8hdWaw?e=VKUg89)
+[Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/JuanF998/MISW4204-202215-CloudConversionTool-Grupo20/files/9857189/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 
 [Documentación API en Postman](https://documenter.getpostman.com/view/15051723/2s84LPvBgq)
 
