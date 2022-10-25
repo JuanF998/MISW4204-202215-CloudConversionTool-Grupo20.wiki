@@ -1,0 +1,1 @@
+[“Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/j_tamayoo_uniandes_edu_co/ET-pgSG5e6pLuklfavecFQsBuee3AnkSMdegatlBq0keDg?e=grjPTX)
