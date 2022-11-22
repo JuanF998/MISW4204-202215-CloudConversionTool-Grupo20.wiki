@@ -5,6 +5,8 @@
 
 > [Entrega 3](https://github.com/JuanF998/MISW4204-202215-CloudConversionTool-Grupo20/files/10008381/Proyecto.1.entrega.3.-.Arquitectura.conclusiones.y.consideraciones.pdf)
 
+> [Entrega 4](https://github.com/JuanF998/MISW4204-202215-CloudConversionTool-Grupo20/files/10062560/Proyecto.1.entrega.4.-.Arquitectura.conclusiones.y.consideraciones.pdf)
+
 
 **Escenario y Pruebas de Estrés API REST y Batch**
 > [Entrega 1](https://github.com/JuanF998/MISW4204-202215-CloudConversionTool-Grupo20/files/9857189/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
@@ -12,6 +14,8 @@
 > [Entrega 2](https://github.com/JuanF998/MISW4204-202215-CloudConversionTool-Grupo20/files/9907274/Entrega.2.-.Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 
 > [Entrega 3](https://github.com/JuanF998/MISW4204-202215-CloudConversionTool-Grupo20/files/10008376/Entrega.3.-.Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
+
+> [Entrega 4](https://github.com/JuanF998/MISW4204-202215-CloudConversionTool-Grupo20/files/10062561/Entrega.4.-.Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 
 
 [Documentación API en Postman](https://documenter.getpostman.com/view/15051723/2s84LPvBgq)
